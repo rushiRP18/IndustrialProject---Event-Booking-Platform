@@ -1,0 +1,83 @@
+/* This basic CSS sets up the sidebar/main content layout 
+    and styles the navigation links.
+*/
+
+/* 1. Overall Layout */
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f4f7f9;
+}
+
+/* 2. Sidebar/Navbar */
+.admin-sidebar {
+    width: 250px;
+    background: #34495e; /* Dark Blue */
+    color: white;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+/* 3. Navigation Links */
+.sidebar-nav {
+    flex-grow: 1; /* Fills space */
+    margin-top: 20px;
+}
+
+.nav-link {
+    display: block;
+    padding: 12px 10px;
+    text-decoration: none;
+    color: #ecf0f1;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    transition: background-color 0.2s;
+    font-size: 1rem;
+}
+
+.nav-link:hover {
+    background-color: #496683;
+}
+
+.nav-link.active {
+    background-color: #2ecc71; /* Green accent for active link */
+    color: white;
+    font-weight: bold;
+}
+
+/* 4. Logout Button */
+.sidebar-footer {
+    padding-top: 20px;
+    border-top: 1px solid #496683;
+}
+
+.logout-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #e74c3c; /* Red color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* 5. Main Content Area */
+.admin-main-content {
+    flex-grow: 1;
+    padding: 30px;
+}
+
+.admin-header h1 {
+    margin-top: 0;
+    color: #34495e;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}

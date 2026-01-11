@@ -1,0 +1,304 @@
+/* --- Global & Page Layout --- */
+
+/* Basic reset and body font */
+
+/* Page container */
+.user-events-page-um {
+  width: 90%;
+  max-width: 1400px; /* Allow it to be wide on large monitors */
+  margin: 2rem auto; /* Center the content with space on top/bottom */
+  padding: 0 1rem;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+  background-color: #0B0C14;
+}
+
+/* Page title */
+.user-events-page-um h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: white; /* A deep blue/gray */
+  margin: 2rem 0;
+}
+
+/* --- Movie Grid Layout --- */
+
+.events-grid-um {
+  display:flex;
+  flex-wrap: wrap;
+  gap: 1.5rem; /* Space between cards */
+  margin: 0 auto;
+
+}
+
+/* --- Movie Card Styling --- */
+
+/* This is the <Link> wrapper */
+.event-card-link-um {
+  text-decoration: none; /* Removes the default link underline */
+  color: inherit; /* Makes text color normal, not blue */
+  display: block; /* Allows the link to fill the grid cell */
+}
+
+/* This is the main card <div> */
+.event-card-um {
+  background-color: #ffffff;
+  border-radius: 12px; /* Softer, modern corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* A subtle, soft shadow */
+  overflow: hidden; /* Clips the image to match the border-radius */
+  height: 100%; /* Ensures all cards in a row are the same height */
+  width: 300px;
+  
+  display: flex;
+  flex-direction: column; /* Stacks image on top of content */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for the card */
+.event-card-um:hover {
+  transform: translateY(-8px); /* Lifts the card up slightly */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12); /* A more pronounced shadow */
+}
+
+/* --- Card Content --- */
+
+/* The movie poster image */
+.event-image-um {
+  width: 100%;
+  height: 420px; /* A fixed height for all posters */
+  object-fit: cover; /* Crucial: Covers the area, crops if needed, doesn't stretch */
+  display: block; /* Removes any bottom space */
+}
+
+/* Wrapper for the text content */
+.event-card-content-um {
+  padding:0.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* This makes the content area fill the remaining space */
+}
+
+/* Movie title */
+.event-card-content-um h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0; /* Clean margins */
+  color: #222;
+}
+
+/* Movie description */
+.event-card-content-um p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  margin: 0;
+  flex-grow: 1; /* Pushes this text to fill space */
+
+  /* --- Text Truncation (Optional but recommended) --- */
+  /* This will limit the description to 3 lines */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* --- "No Movies" Message --- */
+.no-movies-message {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #777;
+  padding: 4rem 0;
+}
+
+/* General Page Styling */
+.user-events-page-ue {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+ 
+  min-height: 100vh;
+  color: white;
+}
+
+.user-events-page-ue h1 {
+    /* text-align: center; */
+    color: white;
+    font-size: 2.5rem;
+    margin-left: 4.5rem;
+    margin-top: 4rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+/* Events Grid Layout */
+.events-grid-ue {
+  display: grid;
+  /* This creates a responsive grid:
+     - It tries to fit as many 380px columns as it can.
+     - On smaller screens, it will automatically become 1 column.
+  */
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 2.5rem; /* Space between cards */
+  max-width: 1400px;
+  margin: 0 auto; /* Center the grid */
+  padding: 0 2rem 3rem; /* Page padding */
+}
+
+/* "No events" message styling */
+.events-grid-ue > p {
+  grid-column: 1 / -1; /* Make this message span all columns */
+  text-align: center;
+  font-size: 1.2rem;
+  color: #777;
+  padding: 3rem;
+}
+
+/* Individual Event Card */
+.event-card-ue {
+  background-color: #ffffff;
+  border-radius: 16px; /* Modern rounded corners */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08); /* Soft, clean shadow */
+  overflow: hidden; /* Keeps the image corners rounded */
+  display: flex;
+  flex-direction: column; /* Stacks card content vertically */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%; /* Ensures all cards in a row can be the same height if needed */
+}
+
+.event-card-ue:hover {
+  transform: translateY(-8px); /* Lifts the card on hover */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Event Image */
+.event-image-ue {
+  width: 100%;
+  height: 240px; /* Consistent image height for all cards */
+  object-fit: cover; /* Prevents image from stretching */
+  display: block;
+}
+
+/* Event Card Content */
+.event-card-ue h3 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #222;
+  margin: 1.25rem 1.5rem 0.5rem;
+}
+
+.event-card-ue p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #666;
+  margin: 0 1.5rem 1rem;
+}
+
+/* Venue Link */
+.event-card-ue p a {
+  color: #007bff; /* Standard link blue */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.event-card-ue p a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Shows Section */
+.shows-section-ue {
+  margin: 0 1.5rem 1.25rem;
+  flex-grow: 1; /* Pushes the button to the bottom */
+}
+
+.shows-section-ue h4 {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.shows-section-ue ul {
+  list-style: none;
+  padding-left: 0;
+  max-height: 120px; /* Allows for scrolling if list is too long */
+  overflow-y: auto;
+  padding-right: 5px; /* Space for scrollbar */
+}
+
+.shows-section-ue li {
+  background-color: #fcfcfc;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  color: #555;
+  transition: background-color 0.2s ease;
+}
+
+.shows-section-ue li:hover {
+  background-color: #f5f5f5;
+}
+
+/* Book Ticket Button */
+.book-ticket-button-ue {
+  display: block;
+  width: calc(100% - 3rem); /* Matches the side padding */
+  margin: 0 1.5rem 1.5rem; /* Puts button at the bottom */
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #007bff; /* Primary action color */
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.book-ticket-button-ue:hover {
+  background-color: #0056b3; /* Darker shade on hover */
+}
+
+.book-ticket-button-ue:active {
+  transform: scale(0.98); /* Click feedback */
+}
+
+/* Responsive Adjustments for Mobile */
+@media (max-width: 768px) {
+  .user-events-page-ue h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .events-grid-ue {
+    padding: 0 1rem 2rem; /* Less padding on mobile */
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  /* On very small screens, force 1 column and remove min-width */
+  .events-grid-ue {
+    grid-template-columns: 1fr;
+  }
+
+  .event-image-ue {
+    height: 200px; /* Smaller image on mobile */
+  }
+
+  .event-card-ue h3 {
+    font-size: 1.4rem;
+  }
+
+  .shows-section-ue ul {
+    max-height: 100px; /* Shorter scroll area */
+  }
+
+  .book-ticket-button-ue {
+    padding: 12px;
+  }
+}

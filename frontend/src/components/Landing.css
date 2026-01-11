@@ -1,0 +1,451 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Instrument Sans", sans-serif;
+}
+
+.home {
+  display: flex;
+  justify-content: space-between;
+  background-color: #0B0C14;
+  height: 35rem;
+  width: 100%;
+}
+
+.right-home img {
+  width: 100%;
+  max-width: 500px;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  left: 0;
+}
+
+.left-home {
+  position: relative;
+  left: 10rem;
+  top: 14rem;
+}
+
+.left-home h1 {
+  font-size: 80px;
+  font-weight: 900;
+  margin-bottom: 20px;
+  color: white;
+  position: relative;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  /* Prevent line breaks */
+}
+
+
+.left-home button {
+  background: linear-gradient(45deg, #FFFFFF, #8C8B9D);
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  font-size: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-left: 2.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover Effect */
+.left-home button:hover {
+  background: linear-gradient(45deg, #8C8B9D, #FFFFFF);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(140, 139, 157, 0.4);
+  color: #000000;
+}
+
+.word-container {
+  display: inline-block;
+  position: relative;
+  height: 1.2em;
+  /* Matches line height for single word */
+  width: auto;
+  /* Adjust to content width */
+  vertical-align: middle;
+  line-height: 1.2;
+  overflow: visible;
+  /* Ensure words aren't clipped */
+  margin-right: 0.5em;
+  /* Small spacing between dynamic word and static text */
+}
+
+.word {
+  position: absolute;
+  top: -80px;
+  left: 38px;
+  width: auto;
+  /* Adjust to content width */
+  height: 1.2em;
+  line-height: 1.2;
+  opacity: 0;
+  transform: translateY(100%);
+  /* Start below */
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  background: linear-gradient(45deg, #ff0000, #ffff00, #00ff00, #00ffff, #0000ff, #ff00ff, #ff0000);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 5s ease infinite;
+  font-size: 80px;
+  /* Match h1 font size explicitly */
+  white-space: nowrap;
+  /* Prevent word break */
+}
+
+.word.visible {
+  opacity: 1;
+  transform: translateY(0);
+  /* Slide into place */
+}
+
+.static-text {
+  display: inline-block;
+  vertical-align: middle;
+  line-height: 1.2;
+  color: white;
+  font-size: 80px;
+  /* Match h1 font size */
+  white-space: nowrap;
+  /* Prevent line breaks */
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.wuh-container {
+  margin-top: 7rem;
+  color: black;
+  z-index: 200;
+  position: relative;
+  min-height: 500px;
+}
+
+.wuh-white-bg {
+  position: absolute;
+  top: -30px;
+  left: 0;
+  width: 100%;
+  height: 63%;
+  background-color: #ffffff;
+  z-index: -1;
+}
+
+.wuh-container h1 {
+  font-size: 50px;
+  font-weight: 900;
+  color: black;
+  margin: 0;
+  padding: 0;
+  margin-left: 4rem;
+}
+
+.wuh-container p {
+  font-size: 20px;
+  color: black;
+  margin: 0;
+  padding: 0;
+  margin-top: 0.2rem;
+  margin-left: 4rem;
+}
+
+.wuh-cards {
+  display: flex;
+  gap: 2rem;
+  margin-top: 4rem;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.wuh-card {
+  display: flex;
+  width: 20%;
+  min-width: 300px;
+  background: #f9f9f9;
+  border-radius: 0px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wuh-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15%;
+  background: #191b3d;
+  transform-origin: bottom left;
+}
+
+.card-left h2 {
+  transform: rotate(-90deg);
+  font-size: 24px;
+  margin: 0;
+  padding: 10px 0;
+  white-space: nowrap;
+  color: #fff;
+}
+
+.card-right {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-right img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.wuh-container button {
+  background-color: white;
+  color: black;
+  padding: 8px 25px;
+  font-size: 23px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 3rem;
+  margin-left: 43%;
+  margin-bottom: 3rem;
+  transition: all 0.3s ease;
+
+
+  &:hover {
+    background: linear-gradient(45deg, #FFFFFF, #8C8B9D);
+    transform: scale(1.02);
+  }
+}
+
+
+
+
+
+
+/* =========================================
+   TABLETS & SMALL LAPTOPS (Max-width: 1024px)
+   ========================================= */
+@media screen and (max-width: 1024px) {
+  .home {
+    display: flex;
+    height: auto;
+    padding: 4rem 2rem;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .left-home {
+    left: 2rem;
+    top: 0;
+    margin-top: 6rem;
+  }
+
+  /* Keep heading tight and consistent */
+  .left-home h1 {
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    column-gap: 0.5rem; /* space between word and static text */
+  }
+
+  .static-text,
+  .word {
+    font-size: 60px;
+  }
+
+  /* Adjust floating word relative to new size */
+  .word {
+    top: -55px;
+    left: 22px;
+  }
+
+  .wuh-cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* =========================================
+   TABLETS & LARGE PHONES (Max-width: 768px)
+   ========================================= */
+@media screen and (max-width: 768px) {
+  .home {
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    padding: 3rem 1.5rem;
+  }
+
+  .left-home {
+    position: static;
+    width: 100%;
+    margin: 0;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left-home h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    column-gap: 0.4rem;
+    row-gap: 0.4rem;
+    justify-content: center;
+  }
+
+  .static-text,
+  .word {
+    font-size: 48px;
+  }
+
+  /* Re-align animated word for this size */
+  .word {
+    top: -45px;
+    left: 16px;
+  }
+
+  .left-home button {
+    margin-left: 0;
+    margin-top: 1.8rem;
+  }
+
+  .right-home img {
+    max-width: 280px;
+    margin: 1.5rem auto 0 auto;
+    display: block;
+  }
+
+  .wuh-container h1,
+  .wuh-container p {
+    margin-left: 0;
+    text-align: center;
+    padding: 0 1.2rem;
+  }
+
+  .wuh-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .wuh-card {
+    width: 90%;
+    max-width: 420px;
+  }
+
+  .wuh-container button {
+    margin-left: 0;
+    display: block;
+    margin: 3rem auto;
+  }
+}
+
+/* =========================================
+   MOBILE PHONES (Max-width: 480px)
+   ========================================= */
+@media screen and (max-width: 480px) {
+  /* Hide right side block completely on mobile */
+  .right-home {
+    display: none;
+  }
+
+  .home {
+    padding: 0;
+    margin: 0;
+    min-height: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* Left section becomes main hero with background */
+  .left-home {
+    width: 100%;
+    padding: 3rem 1.5rem;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* vertical centering */
+    align-items: center;
+    text-align: center;
+
+    background-image:
+      linear-gradient(rgba(0, 0, 0, 0.38), rgba(0, 0, 0, 0.38)),
+      url('/src/assets/rightImg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  /* Bigger heading on mobile, but still clean */
+  .left-home h1 {
+    font-size: 42px;
+    line-height: 1.15;
+    margin: 0 0 1.5rem 0;
+
+    margin-top: 4rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 0.35rem;
+    row-gap: 0.35rem;
+  }
+
+  .static-text,
+  .word {
+    font-size: 42px;
+  }
+
+  /* Fine tune animated word position */
+  .word {
+    top: -38px;
+    left: 20px;
+  }
+
+  /* Keep the button SMALL on mobile */
+  .left-home button {
+    width: 55%;
+    padding: 8px 14px;
+    font-size: 15px;
+    border-radius: 16px;
+    margin-top: 1.5rem;
+  }
+
+  .wuh-container {
+    margin-top: 3rem;
+  }
+
+  .wuh-container h1 {
+    font-size: 32px;
+  }
+}
+
+

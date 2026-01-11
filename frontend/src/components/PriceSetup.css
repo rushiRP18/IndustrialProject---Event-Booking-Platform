@@ -1,0 +1,43 @@
+.setPrice h2{
+    text-align: center !important;
+}
+.bg-ps{
+    background-color: #1E1E1E;
+    height: 200vh;
+}
+.ps h2{
+    text-align: center;
+}
+.ps label{
+    color: white;
+}
+.ps button{
+    width: 10rem;
+    background: linear-gradient(90deg, #4441A1, #19183B);
+     font-size: 18px;
+}
+.ps button:hover{
+    background: linear-gradient(90deg, #19183B, #4441A1);   
+    
+}
+
+.ps button:first-child {
+  background: linear-gradient(90deg, #4441A1, #19183B);
+  color: #fff;
+  font-size: 18px;
+}
+
+.ps button:first-child:hover {
+   background: linear-gradient(90deg, #19183B, #4441A1);
+  
+}
+
+.ps button:last-child {
+ background: linear-gradient(90deg,rgb(214, 58, 58),#4441A1);
+  font-size: 18px;
+  color: #fff;
+}
+
+.ps button:last-child:hover {
+  background: linear-gradient(90deg,#4441A1,rgb(214, 58, 58));
+}

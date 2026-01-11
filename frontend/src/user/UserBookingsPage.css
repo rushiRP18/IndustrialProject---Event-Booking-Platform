@@ -1,0 +1,448 @@
+/* ================================
+   User Bookings Page Styling (Compact & Polished)
+   ================================ */
+
+.user-bookings-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px 18px;
+  min-height: 100vh;
+}
+
+/* Header Section */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  
+  margin-top: 30px;
+  gap: 0.8rem;
+}
+.user-bookings-page hr {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin: 15px 0;
+}
+.user-bookings-page h1 {
+  
+  color: #ffffff;
+  margin: 30px 0 20px;
+  font-size: 2em;
+  font-weight: 600;
+  position: relative;
+  flex: 1;
+}
+
+
+/* Filter Dropdown */
+.filter-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.filter-dropdown label {
+  font-size: 0.95em;
+  color: #e0e0e0;
+}
+
+.filter-select {
+  padding: 8px 14px;
+  border: 1px solid #007bff;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1a1a2e;
+  font-size: 0.9em;
+  font-weight: 500;
+  cursor: pointer;
+  min-width: 140px;
+  transition: all 0.3s ease;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: #00b4d8;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+.filter-select:hover {
+  background: #f1f5ff;
+}
+
+/* Loading and Error */
+.loading,
+.error {
+  text-align: center;
+  font-size: 1em;
+  padding: 30px;
+  color: #555;
+}
+
+.error {
+  color: #e63946;
+  font-weight: 500;
+}
+
+/* No Bookings */
+.no-bookings {
+  text-align: center;
+  padding: 70px 20px;
+  color: #ffffff;
+}
+
+.no-bookings h2 {
+  font-size: 1.4em;
+  margin-bottom: 18px;
+  color: #e0e0e0;
+}
+
+.no-bookings .btn-primary {
+  background: linear-gradient(90deg, #007bff, #00b4d8);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95em;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.no-bookings .btn-primary:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #0056b3, #007bff);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+/* Bookings List */
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Booking Card */
+.booking-card {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  min-height: 160px;
+}
+
+.booking-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Status Badge */
+.status-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75em;
+  font-weight: 600;
+  text-transform: uppercase;
+  z-index: 10;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.status-badge.completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+/* Booking Image */
+.booking-image {
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-right: 1px solid #eee;
+}
+
+/* Booking Details */
+.booking-details {
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+}
+
+.booking-details h3 {
+  color: #007bff;
+  font-size: 1.15em;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+/* Info Row */
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9em;
+  color: #444;
+}
+
+.info-icon {
+  color: #007bff;
+  font-size: 1em;
+  flex-shrink: 0;
+}
+
+/* Seats Info */
+.seats-info {
+  background-color: #f1f5ff;
+  border-left: 3px solid #007bff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-top: 6px;
+}
+
+.seats-info h4 {
+  color: #1a1a2e;
+  font-size: 1em;
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+
+.seats-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.seats-info li {
+  padding: 4px 0;
+  border-bottom: 1px dashed #d0e0ff;
+  font-size: 0.88em;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+}
+
+.seats-info li:last-child {
+  border-bottom: none;
+}
+
+.seats-info li strong {
+  color: #1a1a2e;
+  font-weight: 600;
+}
+
+/* Summary Row */
+.summary-row {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #1a1a2e;
+  font-size: 0.95em;
+}
+
+.summary-row .info-icon {
+  color: #28a745;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .booking-card {
+    flex-direction: column;
+    min-height: unset;
+  }
+
+  .booking-image {
+    width: 100%;
+    height: 160px;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  .status-badge {
+    top: 8px;
+    right: 8px;
+    font-size: 0.7em;
+    padding: 4px 8px;
+  }
+
+  .booking-details {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .user-bookings-page {
+    padding: 12px 8px;
+  }
+
+  .user-bookings-page h1 {
+    font-size: 1.7em;
+  }
+
+  .booking-details h3 {
+    font-size: 1.05em;
+  }
+
+  .info-row,
+  .seats-info li {
+    font-size: 0.85em;
+  }
+}
+
+
+/* Rating Section */
+.rating-section {
+  margin-top: 12px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.rating-section p {
+  margin: 0 0 8px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+.star-rating {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+}
+
+.star {
+  font-size: 1.4em;
+  color: #ddd;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.star.filled {
+  color: #ffc107;
+}
+
+.star:hover {
+  transform: scale(1.1);
+}
+
+/* Average Rating */
+.avg-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 0.9em;
+  color: #28a745;
+  font-weight: 600;
+}
+
+.avg-rating .filled {
+  color: #ffc107;
+  font-size: 1em;
+}
+
+/* --- QR Code & Print Button Styles --- */
+
+/* Align QR, Print button to the right side of the card */
+.ticket-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 0 0 15px; /* Add some padding/margin to separate from details */
+    border-left: 1px dashed #ccc;
+}
+
+.qr-code-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.qr-value-text {
+    font-size: 10px;
+    font-family: monospace;
+    margin-top: 5px;
+    color: #666;
+    text-align: center;
+}
+
+.btn-print {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #007bff; /* Primary color */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-print:hover {
+    background-color: #0056b3;
+}
+
+/* --- PRINT OPTIMIZATION (CRITICAL FOR CLEAN TICKETS) --- */
+@media print {
+    /* Hide non-ticket elements */
+    .user-bookings-page > :not(.bookings-list) {
+        display: none !important;
+    }
+
+    /* Make the list and cards take up the full print area */
+    .bookings-list {
+        display: block !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .booking-card {
+        page-break-after: always; /* Ensure each card starts on a new page */
+        box-shadow: none !important; /* Remove shadows in print */
+        border: 1px solid #333 !important; /* Optional border for definition */
+        padding: 15px !important;
+        margin-bottom: 20px;
+        display: flex; /* Maintain structure */
+    }
+
+    /* Hide the print button when printing */
+    .btn-print {
+        display: none !important;
+    }
+    
+    /* Ensure colors are printed (important for QR code readability) */
+.qr-code-box, .qr-code-box svg {
+    /* Required for Chrome/Safari compatibility */
+    -webkit-print-color-adjust: exact; 
+    /* Standard property name */
+    print-color-adjust: exact; 
+}
+
+}

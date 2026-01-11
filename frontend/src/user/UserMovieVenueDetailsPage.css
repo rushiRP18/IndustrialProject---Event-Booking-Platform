@@ -1,0 +1,244 @@
+/* 🎥 User Venue Page */
+.user-movie-venue-details-page {
+  margin: 5rem 2rem ;
+  
+}
+.selected-seats-info p {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: #ffcc00;
+  font-weight: 600;
+}         
+.user-movie-venue-details-page p{
+  margin-left: 2rem;
+  margin-top: 0.5rem;
+  color: whitesmoke;
+}
+.user-venue-page {
+  margin: 8rem;
+  color: #e0e0e0;
+  background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 100%);
+  border-radius: 16px;
+  padding: 3rem;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+}
+
+/* 🏛️ Venue Header */
+.user-venue-page h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #ffcc00;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 4rem;
+  margin-bottom: 0.5rem;
+}
+
+.user-venue-page h1 i {
+  color: #ffcc00;
+  font-size: 1.8rem;
+}
+
+.user-venue-page p {
+  font-size: 1.1rem;
+  color: #ccc;
+  margin-bottom: 1.2rem;
+}
+
+/* 🗓️ Schedule Section */
+.schedule-section {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 14px;
+  padding: 2rem;
+  margin: 2rem 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.schedule-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.5);
+}
+
+.schedule-section h2 {
+  color: #ffcc00;
+  font-size: 1.6rem;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+
+.schedule-section p {
+  font-size: 1.05rem;
+  margin: 0.3rem 0;
+  color: #ccc;
+}
+
+/* 🎟️ Shows List */
+.shows-list {
+  margin-top: 1.5rem;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 1.2rem;
+}
+
+.shows-list h3 {
+  color: #9fd3c7;
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.shows-list ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 0;
+  margin: 0;
+}
+
+.show-option {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #555;
+  color: #fff;
+  font-weight: 500;
+  transition: background 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.show-option:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffcc00;
+  transform: translateY(-2px);
+}
+
+.show-option.selected {
+  background: #ffcc00;
+  color: #1a1a2e;
+  border-color: #ffcc00;
+  font-weight: 600;
+}
+
+/* 🪑 Seat Layout Section */
+.seat-layout {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.05);
+}
+
+.seat-layout h3 {
+  font-size: 1.5rem;
+  color: #ffcc00;
+  margin-bottom: 1.2rem;
+  text-align: center;
+}
+
+/* 🧭 Seat Zones */
+.seat-zones {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.seat-zone {
+  padding: 1.2rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.seat-zone h4 {
+  font-size: 1.3rem;
+  color: #9fd3c7;
+  margin-bottom: 0.8rem;
+}
+
+/* 🪑 Rows and Seats */
+.seat-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.6rem 0;
+}
+
+.row-label {
+  width: 80px;
+  font-weight: 600;
+  color: #ffcc00;
+  text-align: right;
+  margin-right: 0.8rem;
+}
+
+/* 🎫 Seat Buttons */
+.seat {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.25s ease;
+}
+
+.seat.available:hover {
+  background: #ffcc00;
+  color: #1a1a2e;
+  border-color: #ffcc00;
+  transform: scale(1.1);
+}
+
+.seat.booked {
+  background: rgba(255, 0, 0, 0.6);
+  border-color: rgba(255, 0, 0, 0.9);
+  cursor: not-allowed;
+}
+
+.seat.reserved {
+  background: rgba(255, 165, 0, 0.7);
+  border-color: rgba(255, 165, 0, 1);
+  cursor: not-allowed;
+}
+
+.seat.selected {
+  background: #00e676;
+  border-color: #00c853;
+  color: #000;
+  transform: scale(1.1);
+}
+
+/* 🧾 No Layout Message */
+.seat-layout p {
+  text-align: center;
+  color: #ccc;
+  margin-top: 1rem;
+}
+
+/* 📱 Responsive Layout */
+@media (max-width: 900px) {
+  .user-venue-page {
+    margin: 2rem;
+    padding: 2rem;
+  }
+
+  .shows-list ul {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .seat-row {
+    justify-content: center;
+  }
+
+  .row-label {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0.3rem;
+  }
+}

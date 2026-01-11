@@ -1,0 +1,197 @@
+/* --- Main Container & Theme --- */
+.my-events {
+  background-color: #1E1E1E;
+  color: #EAEAEA;
+  min-height: 100vh;
+}
+
+/* --- Top Banner (UNCHANGED) --- */
+.my-events-top {
+  background-image: url('/src/assets/ce-bg.png');
+  height: 18rem;
+  position: relative;
+  top: -61px;
+  background-size: cover;
+  background-position: center;
+}
+
+.my-events-top h1 {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+  font-size: 50px;
+  color: white;
+}
+
+/* --- Search Section --- */
+.search-section {
+  display: flex;
+  justify-content: center;
+  padding: 0 2rem;
+  margin-top: -4rem;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 2;
+}
+
+.search-bar {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  background-color: #2a2a33;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.search-bar input {
+  flex-grow: 1;
+  border: none;
+  background: transparent;
+  color: #EAEAEA;
+  font-size: 1rem;
+  padding: 0.25rem 0.75rem;
+}
+
+.search-bar input:focus {
+  outline: none;
+}
+
+.search-bar i {
+  color: #888;
+}
+
+.clear-search {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.clear-search:hover {
+  color: #fff;
+}
+
+/* --- "Your Listed Events" Heading --- */
+.yle {
+  margin: 0 2rem 2rem 2rem;
+  font-weight: 600;
+  font-size: 1.8rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #444;
+}
+
+/* --- Events Grid Container (Using CSS Grid for responsive layout) --- */
+.events-container {
+  padding: 0 2rem 3rem 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2.5rem;
+}
+
+/* --- Event Card Design --- */
+.event-card {
+  background: #2a2a33;
+  text-decoration: none;
+  color: #EAEAEA;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #444;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Top Image Section with Date Bar */
+.event-card-top {
+  position: relative;
+  width: 100%;
+  /* UPDATED: Taller aspect-ratio for better poster visibility */
+  aspect-ratio: 3 / 4; 
+  overflow: hidden;
+}
+
+.event-card-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.event-card:hover .event-card-top img {
+  transform: scale(1.05);
+}
+
+.event-date-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #323079;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 8px 12px;
+}
+
+/* Bottom section now holds BOTH info and manage link */
+.event-card-bottom {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.event-card-bottom h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.event-card-bottom p {
+  margin: 0;
+  color: #B0B0B0;
+  font-size: 0.9rem;
+  flex-grow: 1;
+}
+
+/* Manage link styling */
+.event-manage {
+  border: none;
+  padding: 0;
+  margin-top: 1rem;
+  text-align: right;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #00A9FF;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.event-manage:hover {
+  text-decoration: underline;
+}
+
+/* No Events Found Message */
+.no-events {
+  padding: 3rem 2rem;
+  text-align: center;
+  width: 100%;
+  grid-column: 1 / -1;
+}
+
+.no-events p {
+  font-size: 1.2rem;
+  color: #888;
+}

@@ -1,0 +1,55 @@
+.dashboard{
+  background-color: #1E1E1E;
+  height: 100vh;
+}
+.dashboard-top{
+    background-image: url('/src/assets/ce-bg.png');
+    height: 18rem;
+}
+.dashboard-top h1 {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+  font-size: 50px;
+  color: white;
+}
+
+.link-container{
+  display: flex;
+  margin: 3rem 4rem;
+  gap: 1.5rem;
+ 
+}
+.link-container-card{
+  display: flex;
+  height: 250px;
+  width: 250px;
+  border-radius: 20px;
+  border: 2px solid #8C8B9D;
+  text-decoration: none;
+  justify-content: center;
+  align-items: flex-end;
+  background-color: #181925;
+}
+.me{
+  background-image: url('/src/assets/me.jpg');
+  background-repeat: no-repeat;
+  background-size: contain;
+  color: white;
+}
+.lcc-inside {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  align-items: center;
+  font-size: 25px;
+  color: white;
+}
+
+.lcc-inside i{
+  font-size: 60px;
+  position: relative;
+  bottom: 2.8rem;
+}

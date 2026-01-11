@@ -1,0 +1,220 @@
+.create-event {
+  background: #1E1E1E;
+}
+
+.ce-top {
+  background-image: url('/src/assets/ce-bg.png');
+  height: 18rem;
+  position: relative;
+  top: -68px;
+}
+
+.ce-top h2 {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+  font-size: 50px;
+  color: white;
+}
+
+.ce-bottom {
+  display: flex;
+}
+
+.ce-bottom-left,
+.ce-bottom-right {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: space-between;
+
+}
+
+.ce-bottom-left,
+.ce-bottom-right img {
+  opacity: 0.5;
+  max-width: 15rem;
+}
+.form{
+  max-width: 650px;
+}
+
+.ce-form {
+  width: 50%;
+  padding: 2rem;
+  color: white;
+  background-color: #1E1E1E;
+  border-radius: 12px;
+  font-family: "Outfit", sans-serif;
+  margin: auto;
+}
+
+/* Form layout */
+.ce-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  
+  /* spacing between fields */
+}
+
+/* Labels */
+.ce-form label {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  color: white;
+}
+
+/* Inputs, Textarea, Select */
+.ce-form input[type="text"],
+.ce-form textarea,
+.ce-form select,
+.ce-form input[type="file"] {
+  padding: 0.7rem 1rem;
+  border: 1px solid #8C8B9D;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #181925;
+  color: white;
+}
+
+/* Focused fields */
+.ce-form input[type="text"]:focus,
+.ce-form textarea:focus,
+.ce-form select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+  
+}
+
+/* Textarea sizing */
+.ce-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* File input spacing */
+.ce-form input[type="file"] {
+  padding: 0.4rem;
+}
+
+/* Button */
+.ce-form button {
+  background: linear-gradient(135deg ,#4441A1,#19183B);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  width: 15rem;
+  margin: auto;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+/* Button hover/active */
+.ce-form button:hover {
+  background: linear-gradient(135deg ,#19183B,#4441A1);
+}
+
+.ce-form button:active {
+  transform: scale(0.97);
+}
+
+/* Disabled button */
+.ce-form button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Loader spinner */
+.loader {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #007bff;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Image preview */
+.ce-form img {
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* step2 */
+.step2{
+  margin: 0 auto;
+  position: relative;
+  bottom: 60px;
+  padding: 0 2rem;
+  height: 100vh;
+}
+
+.step2 h3{
+  font-size: 40px;
+  font-weight: 600;
+  margin: 0;
+  text-align: center;
+  color: white;
+}
+.step2-container{
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  position: relative;
+  left: 4rem;
+}
+.stp2-card button{
+  background-color: #181925;
+  color: white;
+  padding: 2rem;
+  height: 14rem;
+  width: 14rem;
+  border-radius: 20px;
+  transition: background 0.3s ease, transform 0.2s;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+  &:hover{
+    cursor: pointer;
+    border: 2px solid #8C8B9D;
+    transform: scale(0.97);
+  }
+}
+.stp2-card p{
+  font-size: 20px;
+  margin-top: 2.8rem;
+}
+.stp2-btn button{
+  font-size: 20px;
+  margin-top: 10rem;
+  padding: 1rem 2.5rem;
+  border-radius: 40px;
+  background-color: #29265d;
+  color: white;
+  transition: background 0.5s ease, transform 0.2s;
+
+  &:hover{
+    cursor: pointer;
+    color: #29265d;
+    background-color: white;
+    
+  }
+}

@@ -1,0 +1,47 @@
+.user-movie-venues-page{
+  
+  width: 50%;
+  margin: 4rem auto;
+  padding: 2rem;
+  border: 2px solid;
+  border-image: linear-gradient(45deg, #4441A1, white) 1;
+  border-radius: 20px;
+}
+.venue-card{
+  background-color: #ffffff;
+  border-radius: 0 0 12px 12px; /* Softer, modern corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* A subtle, soft shadow */
+  overflow: hidden; /* Clips the image to match the border-radius */
+  height: 100%; /* Ensures all cards in a row are the same height */
+  display: flex;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 1rem;
+  margin: 1rem 0 0.5rem;
+  color: black;
+}
+
+.venue-card-add{
+  display: flex;
+  align-items: center;
+}
+.venue-card-add i{
+  font-size: 2rem;
+  margin-right: 0.5rem;
+}
+.venue-card-btn button{
+  background: linear-gradient(90deg, #19183B, #4441A1);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 0.5rem ;
+  width: 90px;
+}
+
+.venue-card-btn button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}

@@ -1,0 +1,160 @@
+.signup {
+    height: 100vh;
+    padding: 2rem;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.left_signup {
+    background-image: url('/src/assets/signup.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    width: 40%;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+    margin-left: 5rem;
+
+}
+.ls-top{
+    margin: 1rem 2rem;
+}
+.ls-top h2 {
+    font-size: 25px;
+    margin: 0;
+    font-weight: 700;
+}
+.ls-bottom {
+    margin: 1rem 2rem;
+}
+.ls-bottom h1{
+    margin: 0;
+    font-size: 50px;
+}
+.ls-bottom p {
+   color: white;
+} 
+.right_signup {
+  margin: 18rem 4rem; /* Remove large margins for better responsiveness */
+  width: 60%; /* Complement left section */
+  max-width: 600px; /* Limit width for larger screens */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right_signup h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #5b5987;
+  margin-left: 2rem;
+  /* Center title for better alignment */
+}
+
+/* Form Styling */
+form {
+  width: 100%;
+  max-width: 500px; /* Slightly smaller for better fit */
+  margin: 0 auto; /* Center form */
+}
+
+form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem; /* Add spacing below labels */
+  color: #333;
+}
+
+form input {
+  width: 100%; /* Full width within container */
+  padding: 12px 14px;
+  margin-bottom: 0.4rem; /* Consistent spacing */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+form input:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.4);
+}
+
+form button {
+  width: 100%; /* Full width for consistency */
+  padding: 12px; /* Consistent padding */
+  margin: 0.5rem 0; /* Center vertically */
+  border: none;
+  background: #4a90e2;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+form button i{
+    margin-right: 1rem;
+}
+form button:hover {
+  background: #357ab8;
+}
+
+/* Bottom Section */
+.rs-bottom {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.rs-bottom-btn {
+  display: flex;
+  justify-content: center; /* Center buttons */
+  gap: 1rem; /* Consistent spacing */
+  margin-bottom: 1.5rem;
+}
+
+.rs-bottom-btn button {
+  width: 100%;
+  max-width: 200px; /* Smaller buttons for balance */
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  color: #444;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.rs-bottom-btn button:hover {
+  background: #f5f5f5;
+  border-color: #999;
+}
+
+.rs-bottom hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 1.5rem 0;
+}
+
+.rs-bottom .ha p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.rs-bottom .ha a {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.rs-bottom .ha a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,180 @@
+/* src/admin/ManageOrganizers.css */
+
+.organizer-management-container {
+    padding: 20px;
+}
+
+.search-bar-container {
+    margin-bottom: 25px;
+}
+
+.search-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.search-input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.organizer-table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.organizer-table th, .organizer-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+    color: black;
+}
+
+.organizer-table th {
+    background-color: #e9ecef;
+    color: #495057;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.organizer-table tr:hover {
+    background-color: #f8f9fa;
+}
+
+.action-cell {
+    width: 150px;
+}
+
+.btn-view-events {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+    width: 80%;
+}
+
+.btn-view-events:hover {
+    background-color: #0056b3;
+}
+
+.empty-state-message {
+    padding: 40px;
+    text-align: center;
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    border-radius: 8px;
+    color: #856404;
+    margin-top: 20px;
+}
+
+/* --- Modal Scroll and Sizing Fixes --- */
+
+.modal-content {
+    /* Existing background, padding, border-radius remain */
+    width: 90%;
+    max-width: 700px;         /* Increased max-width for better event details display */
+    max-height: 90vh;         /* CRITICAL FIX 1: Limit modal height to prevent screen overflow */
+    display: flex;
+    flex-direction: column;   /* Ensures header, body, and footer stack correctly */
+}
+
+/* CRITICAL FIX 2: Make the body content scrollable */
+.modal-body {
+    padding-top: 15px;
+    overflow-y: auto;         /* Enables vertical scrolling when content exceeds max-height */
+    flex-grow: 1;             /* Allows the body to take up all available vertical space */
+}
+
+
+/* --- Schedule and Detail Styling (for better readability) --- */
+
+.modal-header {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.event-image-container {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.event-modal-image {
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.detail-section {
+    margin-top: 15px;
+    padding: 10px;
+    border-left: 3px solid #007bff;
+    background-color: #f9f9f9;
+}
+
+.detail-section h3 {
+    margin-top: 0;
+    color: #007bff;
+}
+
+.schedule-block {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.shows-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.show-time-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #495057;
+}
+
+.price-list {
+    list-style: none;
+    padding: 0;
+    margin: 5px 0 0 0;
+    font-size: 0.9rem;
+}
+.close-btn {
+    background-color: #e21c4a;
+    color: white;
+    font-size: 20px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}

@@ -1,0 +1,210 @@
+/* EventDetail.css */
+
+/* --- Core Theme & Layout --- */
+.bg {
+  background-color: #1E1E1E;
+  padding-bottom: 3rem;
+  min-height: 100vh;
+}
+
+/* This is the top page banner which remains unchanged as requested */
+.ce-top.ce-top-img2 {
+  background-image: url('/src/assets/ce-bg.png'); /* Ensure you have this image */
+  height: 18rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  top: -61px;
+}
+
+.ce-top.ce-top-img2 h2 {
+  color: white;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+/* --- Main Content Container --- */
+.event-detail-container {
+  max-width: 900px;
+  margin: 0rem auto 2rem auto; /* Pulls the card up over the banner */
+  position: relative;
+  z-index: 2;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  border: 1px solid #444;
+}
+
+/* --- Event Header (Poster + Title) --- */
+.event-header {
+  display: flex;
+  align-items: center;
+  background-color: #1A1A22; /* Very dark blue/black */
+  padding: 2rem 2.5rem;
+  gap: 2rem;
+}
+
+.event-poster img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.event-header-info h2 {
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.event-header-info p {
+  color: #B0B0B0;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* --- Main Content Form/Display Area --- */
+.event-detail-content {
+  background-color: #fff;
+  padding: 2.5rem;
+  color: #333;
+}
+
+.detail-group {
+  margin-bottom: 1.5rem;
+}
+
+.detail-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: #555;
+  text-transform: uppercase;
+}
+
+.detail-value {
+  background-color: #f0f2f5;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #333;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* --- Section Cards (for Venue, Schedules) --- */
+.additional-details-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.section-card {
+  padding: 1.5rem 2rem;
+  background-color: #2a2a33;
+  border-radius: 12px;
+  border: 1px solid #444;
+  color: #EAEAEA;
+}
+
+.section-card h3 {
+  color: #fff;
+  border-bottom: 1px solid #555;
+  padding-bottom: 0.75rem;
+  margin: 0 0 1.5rem 0;
+  font-size: 1.5rem;
+}
+
+
+.schedule-item, .show-item {
+  border-left: 3px solid #007bff;
+  padding-left: 1rem;
+  margin-bottom: 1.5rem;
+}
+.schedule-item p{
+  color: white;
+}
+.price-list p {
+  margin: 0.25rem 0;
+}
+
+/* --- Seat Map Styling --- */
+.seat-map-container h4 {
+  font-size: 1.2rem;
+  color: #ddd;
+  margin-bottom: 1rem;
+}
+.seat-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+.seat {
+  width: 35px;
+  height: 35px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #555;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+.seat.available {
+  background-color: #6c757d;
+}
+.seat.booked {
+  background-color: #28a745;
+}
+
+/* --- Action Buttons --- */
+.action-buttons {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #5a2d91, #323079);
+  color: white;
+}
+.btn-primary:hover {
+  opacity: 0.9;
+  box-shadow: 0 4px 15px rgba(90, 45, 145, 0.3);
+}
+
+.btn-danger {
+  background-color: #e53e3e;
+  color: white;
+}
+.btn-danger:hover {
+  background-color: #c53030;
+}
+
+.btn-secondary {
+    background-color: #007bff;
+    color: white;
+}
+.btn-secondary:hover {
+    background-color: #0056b3;
+}

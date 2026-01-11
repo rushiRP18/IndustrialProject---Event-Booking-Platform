@@ -1,0 +1,18 @@
+.btn-back{
+    padding: 8px 12px;
+    background: linear-gradient(45deg, #4441A1, #19183B );
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+
+    &:hover {
+        background: linear-gradient(45deg, #19183B, #4441A1 );
+    }   
+}
+.event-list-header{
+    color: #4441A1;
+    font-size: 1.5rem;  
+    margin-bottom: 10px;
+}
